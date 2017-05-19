@@ -15,6 +15,6 @@ this might take some time
 
 ### list species in unidentified genera
 
-`species where genus like 'Zzz%'`
+`species where genus.genus like 'Zzz%'`
 
 a listing of species unidentified genus but to get all you have to add something with sp too...
